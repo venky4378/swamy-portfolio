@@ -1,43 +1,110 @@
-# Venkayya Swamy Chamanthi - Developer Portfolio
+# Venkayya Swamy Chamanthi | Developer Portfolio
 
-A modern, high-performance developer portfolio built with **React 19, Vite, Tailwind CSS**, and an executive dark aesthetic.
+<p align="center">
+  <a href="https://swamy-portfolio-lake.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_Visit_Live_Portfolio-Open_Website-blue?style=for-the-badge" alt="Visit Live Portfolio"/>
+  </a>
+</p>
 
-Live URL: *(Deploy to Vercel or GitHub Pages)*
+<p align="center">
+  <a href="https://github.com/venky4378/swamy-portfolio">GitHub Repository</a> |
+  <a href="https://swamy-portfolio-lake.vercel.app/">Live Portfolio</a>
+</p>
 
-## 🚀 Quick Start (Local Development)
+## About the Project
+
+This is my personal developer portfolio, created with the help of AI tools. I used AI-assisted development to design and develop the website, organize its sections, and bring my professional profile, technical skills, projects, and experience together in one place.
+
+The portfolio is built using React, Vite, and Tailwind CSS. I also explored the project structure, worked with the code, and learned how different components come together to create a responsive web application.
+
+My goal was to establish an online presence where recruiters and developers can easily explore my work and connect with me.
+
+## Features
+
+- Personal introduction and profile section.
+- Technical skills overview.
+- Projects showcase.
+- Professional experience section.
+- Resume viewing and download.
+- Contact section.
+- Interactive background and navigation.
+- Responsive user interface.
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React 19 | Frontend development |
+| JavaScript | Application logic |
+| Vite | Development and build tool |
+| Tailwind CSS 4 | Styling |
+| Lucide React | Icons |
+| Vercel | Deployment |
+| Git & GitHub | Version control |
+
+## Development Approach
+
+- Used AI tools to assist with UI development and implementation.
+- Worked with React components and project structure.
+- Used Vite for development and production builds.
+- Used Tailwind CSS for styling.
+- Deployed the application using Vercel.
+
+## Getting Started
+
+### Prerequisites
+- Node.js
+- npm
+- Git
+
+### Clone the Repository
 
 ```bash
-# 1. Install dependencies
-npm install
+git clone https://github.com/venky4378/swamy-portfolio.git
+```
 
-# 2. Run local development server
+### Navigate to the Project
+
+```bash
+cd swamy-portfolio
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Start Development Server
+
+```bash
 npm run dev
 ```
 
-Visit `http://localhost:5173` in your browser.
+Open the local URL provided in your terminal.
 
-## 📦 Production Build
+## Available Commands
 
-```bash
-npm run build
-```
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts development server |
+| `npm run build` | Creates production build |
+| `npm run preview` | Previews production build |
+| `npm run lint` | Runs Oxlint |
 
-The output will be in the `dist/` directory, ready to deploy.
+## Deployment
 
-## 🌐 Deploy to Vercel (Recommended - 1 Click)
+The application is deployed on Vercel.
 
-1. Push this repository to GitHub:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit of developer portfolio"
-   git branch -M main
-   git remote add origin https://github.com/venky4378/portfolio.git
-   git push -u origin main
-   ```
-2. Log in to [Vercel](https://vercel.com) with GitHub.
-3. Click **Add New Project**, select `portfolio`, and click **Deploy**.
-   *(The included `vercel.json` ensures full SPA routing support).*
+**Live Website:** https://swamy-portfolio-lake.vercel.app/
 
-## 📄 License
-MIT License. Created by Venkayya Swamy Chamanthi.
+## Connect With Me
+
+- **GitHub:** https://github.com/venky4378
+- **Portfolio:** https://swamy-portfolio-lake.vercel.app/
+
+---
+
+<p align="center">
+  Made with AI-assisted development by <strong>Venkayya Swamy Chamanthi</strong>
+</p>
